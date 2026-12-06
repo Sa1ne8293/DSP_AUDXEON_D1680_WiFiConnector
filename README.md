@@ -34,14 +34,14 @@ Built as a reliable replacement for the legacy *Car DSP Pad v3.0.4*, **D1680 DSP
 ## Installation
 
 ### On an Android Phone
-1. Download the latest `app-release.apk` from the **Releases** page.
+1. Download the latest `DPS.AUDXEON.D1680.apk` from the **Releases** page.
 2. Open the APK file on your phone (enable **Install from Unknown Sources** if prompted).
 3. Tap **Install**.
 
 ### On an Android Car Head Unit
-1. Copy `app-release.apk` to a USB flash drive (or transfer it via Wi-Fi/Bluetooth).
+1. Copy `DPS.AUDXEON.D1680.apk` to a USB flash drive (or transfer it via Wi-Fi/Bluetooth).
 2. Plug the USB drive into your head unit and open the built-in **File Manager**.
-3. Tap `app-release.apk` and select **Install**.
+3. Tap `DPS.AUDXEON.D1680.apk` and select **Install**.
 
 *(Note: If upgrading from an earlier debug build, uninstall the debug build first. Future signed release updates install directly over v1.0.0+ without uninstalling.)*
 
