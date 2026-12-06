@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bold geometric "D" (x: 26..42.5, y: 36..62) -->
+    <path
+        android:fillColor="#F0F6FC"
+        android:fillType="evenOdd"
+        android:pathData="M26,36 H34 C39.5,36 42.5,40 42.5,49 C42.5,58 39.5,62 34,62 H26 Z M30.5,40.4 V57.6 H33.8 C36.8,57.6 38,55.2 38,49 C38,42.8 36.8,40.4 33.8,40.4 Z" />
+
+    <!-- Bold geometric "S" (x: 45..63, y: 36..62) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60.5,40.5 C59.1,38.4 56.6,38.2 54,38.2 C49.6,38.2 47.5,40.3 47.5,43.2 C47.5,46.4 50,47.5 54,48.5 C58,49.5 60.8,50.8 60.8,54.4 C60.8,57.8 58.2,59.8 53.8,59.8 C50.8,59.8 48.5,59.0 47.2,57.2"
+        android:strokeWidth="4.4"
+        android:strokeColor="#F0F6FC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bold geometric "P" (x: 66..82, y: 36..62) -->
+    <path
+        android:fillColor="#F0F6FC"
+        android:fillType="evenOdd"
+        android:pathData="M66,36 H74.5 C79.2,36 82,39 82,44.2 C82,49.4 79.2,52.4 74.5,52.4 H70.5 V62 H66 Z M70.5,40.3 V48.1 H74.2 C76.5,48.1 77.6,46.7 77.6,44.2 C77.6,41.7 76.5,40.3 74.2,40.3 Z" />
+
+    <!-- Equalizer / Audio Wave Accent below DSP (y: 66..76) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33,72 L33,76 M40,69 L40,76 M47,67 L47,76 M61,68 L61,76 M68,70 L68,76 M75,72 L75,76"
+        android:strokeWidth="3.2"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,65 L54,76"
+        android:strokeWidth="3.4"
+        android:strokeColor="#3FB950"
+        android:strokeLineCap="round" />
+</vector>
