@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DSPWiFiConnector"
+rootProject.name = "DSP_AUDXEON_D1680_WiFiConnector"
 include(":app")
  
