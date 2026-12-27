@@ -117,6 +117,9 @@ fun EqCrossoverTabContent(
             onSetLinkPair = onSetLinkPair
         )
 
+        // Calculated frequency response for the currently selected DSP channel.
+        DspResponseGraph(channel = channel)
+
         if (isLandscape) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
